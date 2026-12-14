@@ -1,8 +1,8 @@
 # Media assets
 
-Place your own media files in this folder:
+You can store your own media files in this folder, for example:
 
-- `sample-audio.mp3` — used by the audio player on the home page.
-- `sample-video.mp4` — used by the video player on the home page.
+- `my-audio.mp3`
+- `my-video.mp4`
 
-These files are intentionally not included. Add media that you own or have permission to use.
+Then update the matching `<source src="...">` paths in `index.html` to point to your files. The page currently uses short public CC0 sample clips hosted by MDN so the audio and video players work immediately when online.
