@@ -25,12 +25,15 @@ No package installation or build command is required.
 
 ## Add your own media
 
-Create an `assets` folder and add:
+The audio and video players initially use short public CC0 sample clips hosted by MDN, so the controls have playable media immediately.
 
-- `sample-audio.mp3`
-- `sample-video.mp4`
+To use your own files:
 
-The audio and video players in the page already point to these filenames. You can also replace the sample online images in `index.html` with your own image files.
+1. Put your files in the `assets/` folder (for example, `my-audio.mp3` and `my-video.mp4`).
+2. In `index.html`, change the audio `<source src="...">` to `assets/my-audio.mp3`.
+3. Change the video `<source src="...">` to `assets/my-video.mp4`.
+
+You can also replace the sample online images in `index.html` with your own image files.
 
 ## Customise the page
 
